@@ -26,7 +26,7 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/admin_control_center/css/admin_control_center.css"
-# app_include_js = "/assets/admin_control_center/js/admin_control_center.js"
+app_include_js = "/assets/admin_control_center/js/global_force_logout.js.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/admin_control_center/css/admin_control_center.css"

@@ -1,0 +1,101 @@
+<!-- admin_control_center/page/admin_dashboard/admin_dashboard.html -->
+
+<div class="padding" style="max-width: 1400px; margin: 0 auto;">
+    <!-- Header -->
+    <div class="flex justify-between items-center mb-4">
+        <div>
+            <h1 class="text-2xl font-bold">Admin Control Center</h1>
+            <p class="text-muted">Real-time user session management</p>
+        </div>
+        <div class="flex gap-2">
+            <button class="btn btn-default btn-sm" id="refresh-btn">
+                <i class="fa fa-refresh"></i> Refresh
+            </button>
+            <button class="btn btn-primary btn-sm" id="broadcast-btn">
+                <i class="fa fa-bullhorn"></i> Broadcast
+            </button>
+        </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="row mb-4">
+        <div class="col-sm-4">
+            <div class="stat-card">
+                <div class="stat-label">Total Users</div>
+                <div class="stat-number" id="total-users">0</div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="stat-card">
+                <div class="stat-label">Active Now</div>
+                <div class="stat-number text-green" id="active-users">0</div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="stat-card">
+                <div class="stat-label">Offline</div>
+                <div class="stat-number text-muted" id="offline-users">0</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filters & Search -->
+    <div class="row mb-3">
+        <div class="col-sm-4">
+            <input type="text" class="form-control" id="search-input" placeholder="Search by name or email...">
+        </div>
+        <div class="col-sm-8 text-right">
+            <div class="btn-group" role="group">
+                <button type="button" class="btn btn-sm btn-default filter-btn active" data-filter="all">All</button>
+                <button type="button" class="btn btn-sm btn-default filter-btn" data-filter="online">Online (<span id="online-count">0</span>)</button>
+                <button type="button" class="btn btn-sm btn-default filter-btn" data-filter="offline">Offline</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Table -->
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+                <tr>
+                    <th>User</th>
+                    <th>Status</th>
+                    <th>Role</th>
+                    <th>Last IP</th>
+                    <th>Last Active</th>
+                    <th style="width: 180px;">Actions</th>
+                </tr>
+            </thead>
+            <tbody id="user-table-body">
+                <tr><td colspan="6" class="text-center text-muted">Loading users...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<style>
+.stat-card {
+    background: #fff;
+    border: 1px solid #d1d8dd;
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+}
+.stat-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #8d99a6;
+    letter-spacing: 0.5px;
+}
+.stat-number {
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+.text-green { color: #31a354; }
+.text-muted { color: #8d99a6; }
+.filter-btn.active {
+    background-color: #36414c;
+    color: #fff;
+}
+</style>
