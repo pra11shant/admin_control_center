@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-07-22 10:24:03.887570",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-07-22 10:24:03.887570",
+ "modified_by": "Administrator",
+ "module": "Admin Control Center",
+ "name": "admin-dashboard",
+ "owner": "Administrator",
+ "page_name": "admin-dashboard",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Admin Dashboard"
+}
